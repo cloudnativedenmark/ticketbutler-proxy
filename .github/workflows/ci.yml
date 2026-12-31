@@ -27,7 +27,7 @@ jobs:
       # -race because the refresh loop and the request handlers share the snapshot.
       - run: go test -race ./...
 
-      - uses: golangci/golangci-lint-action@v9
+      - uses: golangci/golangci-lint-action@v10
         with:
           version: latest
 
